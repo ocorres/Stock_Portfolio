@@ -4,12 +4,13 @@ An educational, browser-based stock portfolio application for CMPE165. Upload hi
 
 ## Run locally
 
-Requires Node.js 22 or newer. There are no third-party runtime or test dependencies.
+Requires Node.js 22 or newer. There are no third-party runtime dependencies. UI tests use Jest 30.5.2 and jest-environment-jsdom 30.5.2 (development dependencies). Node 24 is used for the recorded verification.
 
 ```bash
 git clone https://github.com/ocorres/Stock_Portfolio.git
 cd Stock_Portfolio
 git checkout feature/web-portfolio
+npm ci
 npm test
 npm run build
 npm run dev
@@ -56,6 +57,7 @@ Deployment status: **not deployed or verified on Vercel yet**. Local browser ver
 
 Start with [the shared handoff](docs/handoff/00_START_HERE.md). These checklists supersede the previous Streamlit/fixed-four-sector plan.
 
+- [Jest UI testing technical handoff](docs/UI_TESTING.md)
 - [Test cases, results and acceptance criteria](docs/TESTING.md)
 - [Independent calculation verification](docs/CALCULATION_VERIFICATION.md)
 - [AI-use disclosure](docs/AI_USE.md)

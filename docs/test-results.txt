@@ -1,18 +1,28 @@
-✔ unit: CSV handles quoted company names, CRLF, BOM and escaped quotes (1.755707ms)
-✔ unit: input amount validates values and returns exact cents (0.311087ms)
-✔ unit: historical returns and sample covariance calculation (4.580557ms)
-✔ unit: correlation affects portfolio volatility (0.22174ms)
-✔ unit: inverse weights enforce cap and redistribute, including zero volatility (1.400116ms)
-✔ unit: allocation reconciles tiny and fractional amounts (0.320867ms)
-✔ unit: independently worked weighted return, baseline and scenario (0.304209ms)
-✔ integration: duplicate cleaning and common-date intersection are recorded (2.118205ms)
-✔ integration: invalid prices, dates, metadata and sector counts fail clearly (0.690598ms)
-✔ integration: all profiles complete fixture and equal-weight baseline matches Balanced (1.180913ms)
-✔ acceptance: actual 12-stock sample covers three sectors for each profile (41.944255ms)
-✔ acceptance: arbitrary 20-company/five-sector universe and negative returns work (48.838615ms)
-✔ acceptance: ties resolve alphabetically independent of candidate score (0.269788ms)
-✔ system: build publishes complete static assets and module imports (107.64721ms)
-✔ unit: displayed percentages sum exactly to 100.00% (0.872228ms)
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> stock-portfolio-lab@1.0.0 test
+> npm run test:core && npm run test:ui
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> stock-portfolio-lab@1.0.0 test:core
+> node --test tests/*.test.js
+
+✔ unit: CSV handles quoted company names, CRLF, BOM and escaped quotes (1.460347ms)
+✔ unit: input amount validates values and returns exact cents (0.481275ms)
+✔ unit: historical returns and sample covariance calculation (1.924579ms)
+✔ unit: correlation affects portfolio volatility (0.358134ms)
+✔ unit: inverse weights enforce cap and redistribute, including zero volatility (1.153643ms)
+✔ unit: allocation reconciles tiny and fractional amounts (0.54448ms)
+✔ unit: independently worked weighted return, baseline and scenario (0.300907ms)
+✔ integration: duplicate cleaning and common-date intersection are recorded (2.033903ms)
+✔ integration: invalid prices, dates, metadata and sector counts fail clearly (0.6215ms)
+✔ integration: all profiles complete fixture and equal-weight baseline matches Balanced (1.07426ms)
+✔ acceptance: actual 12-stock sample covers three sectors for each profile (35.5074ms)
+✔ acceptance: arbitrary 20-company/five-sector universe and negative returns work (94.353743ms)
+✔ acceptance: ties resolve alphabetically independent of candidate score (0.964386ms)
+✔ system: build publishes complete static assets and module imports (173.237524ms)
+✔ unit: displayed percentages sum exactly to 100.00% (1.317943ms)
 ℹ tests 15
 ℹ suites 0
 ℹ pass 15
@@ -20,4 +30,16 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 219.271383
+ℹ duration_ms 322.364265
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> stock-portfolio-lab@1.0.0 test:ui
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand
+
+(node:81) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Test Suites: 1 passed, 1 total
+Tests:       16 passed, 16 total
+Snapshots:   0 total
+Time:        0.989 s, estimated 1 s
+Ran all test suites.

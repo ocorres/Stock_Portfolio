@@ -1,1 +1,20 @@
-{"name":"stock-portfolio-lab","version":"1.0.0","private":true,"type":"module","engines":{"node":">=22"},"scripts":{"test":"node --test tests/*.test.js","build":"node scripts/build.mjs","dev":"node scripts/serve.mjs"}}
+{
+  "name": "stock-portfolio-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "npm run test:core && npm run test:ui",
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "test:core": "node --test tests/*.test.js",
+    "test:ui": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand"
+  },
+  "devDependencies": {
+    "jest": "30.5.2",
+    "jest-environment-jsdom": "30.5.2"
+  }
+}
