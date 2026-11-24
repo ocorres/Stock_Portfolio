@@ -1,0 +1,4 @@
+export const mean=a=>a.reduce((s,x)=>s+x,0)/a.length;
+export function covariance(a,b){const ma=mean(a),mb=mean(b);return a.reduce((s,x,i)=>s+(x-ma)*(b[i]-mb),0)/(a.length-1);}
+export function analyze(dataset){const stocks=dataset.stocks.map(s=>{const daily=s.prices.slice(1).map((p,i)=>p/s.prices[i]-1);return {...s,daily,return:s.prices.at(-1)/s.prices[0]-1,volatility:Math.sqrt(Math.max(0,covariance(daily,daily))*252)};});const cov=stocks.map(a=>stocks.map(b=>covariance(a.daily,b.daily)*252));if(stocks.some(s=>!Number.isFinite(s.return)||!Number.isFinite(s.volatility))||cov.flat().some(x=>!Number.isFinite(x)))throw Error('Prices produce nonfinite calculations. Check the price magnitudes.');return {...dataset,stocks,cov};}
+export function portfolioVolatility(indices,weights,cov){let v=0;for(let i=0;i<4;i++)for(let j=0;j<4;j++)v+=weights[i]*weights[j]*cov[indices[i]][indices[j]];return Math.sqrt(Math.max(0,v));}

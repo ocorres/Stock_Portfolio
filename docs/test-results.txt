@@ -1,0 +1,23 @@
+✔ unit: CSV handles quoted company names, CRLF, BOM and escaped quotes (1.755707ms)
+✔ unit: input amount validates values and returns exact cents (0.311087ms)
+✔ unit: historical returns and sample covariance calculation (4.580557ms)
+✔ unit: correlation affects portfolio volatility (0.22174ms)
+✔ unit: inverse weights enforce cap and redistribute, including zero volatility (1.400116ms)
+✔ unit: allocation reconciles tiny and fractional amounts (0.320867ms)
+✔ unit: independently worked weighted return, baseline and scenario (0.304209ms)
+✔ integration: duplicate cleaning and common-date intersection are recorded (2.118205ms)
+✔ integration: invalid prices, dates, metadata and sector counts fail clearly (0.690598ms)
+✔ integration: all profiles complete fixture and equal-weight baseline matches Balanced (1.180913ms)
+✔ acceptance: actual 12-stock sample covers three sectors for each profile (41.944255ms)
+✔ acceptance: arbitrary 20-company/five-sector universe and negative returns work (48.838615ms)
+✔ acceptance: ties resolve alphabetically independent of candidate score (0.269788ms)
+✔ system: build publishes complete static assets and module imports (107.64721ms)
+✔ unit: displayed percentages sum exactly to 100.00% (0.872228ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 219.271383
