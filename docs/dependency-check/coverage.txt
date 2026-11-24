@@ -1,0 +1,23 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> stock-portfolio-lab@1.0.0 test:ui
+> node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand --coverage
+
+(node:117) ExperimentalWarning: VM Modules is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+---------------|---------|----------|---------|---------|-------------------
+File           | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+---------------|---------|----------|---------|---------|-------------------
+All files      |   91.26 |    77.22 |     100 |     100 |                   
+ analytics.js  |   96.15 |    83.33 |     100 |     100 | 3                 
+ app.js        |   97.05 |    77.77 |     100 |     100 | 10-11,13-17,20    
+ csv.js        |   81.96 |    71.42 |     100 |     100 | 3-15              
+ data.js       |      80 |       75 |     100 |     100 | 2-5,8,10-11,14-19 
+ portfolio.js  |   96.42 |    92.85 |     100 |     100 | 3                 
+ strategies.js |   96.15 |     82.6 |     100 |     100 | 6,9,11,13         
+---------------|---------|----------|---------|---------|-------------------
+Test Suites: 1 passed, 1 total
+Tests:       16 passed, 16 total
+Snapshots:   0 total
+Time:        1.459 s
+Ran all test suites.
