@@ -2,6 +2,11 @@
 
 An educational, browser-based stock portfolio application for CMPE165. Upload historical adjusted prices, enter a hypothetical investment, and compare Conservative, Balanced and Growth strategies. No login, trading, database or runtime AI API.
 
+## Deliverables:
+Report: https://docs.google.com/document/d/1fXVC3rIwTnnd4_31omdwrKfWtmUeZa4Mc7npqbcLeWM/edit?tab=t.0#heading=h.mx5ryxetv5sm
+Loom Recording: https://www.loom.com/share/b606eb1d798a4e6bb88a1c706ab50db6
+Presentation: https://docs.google.com/presentation/d/1EBJB1Dw6Xwd3I5myJXMYm-LxMXZV7oCYONkV_QEyIf0/edit?usp=sharing
+
 ## Run locally
 
 Requires Node.js 22 or newer. There are no third-party runtime dependencies. UI tests use Jest 30.5.2 and jest-environment-jsdom 30.5.2 (development dependencies). Node 24 is used for the recorded verification.
