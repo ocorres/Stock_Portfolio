@@ -14,7 +14,7 @@ Requires Node.js 22 or newer. There are no third-party runtime dependencies. UI 
 ```bash
 git clone https://github.com/ocorres/Stock_Portfolio.git
 cd Stock_Portfolio
-git checkout feature/web-portfolio
+git checkout main
 npm ci
 npm test
 npm run build
@@ -55,10 +55,10 @@ Deployment status: **not deployed or verified on Vercel yet**. Local browser ver
 
 | Role | Name | Checklist |
 |---|---|---|
-| Member 1 — Lead / integration / deployment | To assign | [Lead](docs/handoff/01_LEAD.md) |
-| Member 2 — Data / analysis | To assign | [Data](docs/handoff/02_DATA.md) |
-| Member 3 — Strategy / portfolio math | To assign | [Portfolio](docs/handoff/03_PORTFOLIO.md) |
-| Member 4 — UI / demo | To assign | [UI](docs/handoff/04_UI.md) |
+| Member 1 — Lead / integration / deployment | Julian Christian Simmons | [Lead](docs/handoff/01_LEAD.md) |
+| Member 2 — Data / analysis | Taiga Fukushima | [Data](docs/handoff/02_DATA.md) |
+| Member 3 — Strategy / portfolio math | Omar Corres Salazar | [Portfolio](docs/handoff/03_PORTFOLIO.md) |
+| Member 4 — UI / demo | Umar Waheed | [UI](docs/handoff/04_UI.md) |
 
 Start with [the shared handoff](docs/handoff/00_START_HERE.md). These checklists supersede the previous Streamlit/fixed-four-sector plan.
 
@@ -66,12 +66,8 @@ Start with [the shared handoff](docs/handoff/00_START_HERE.md). These checklists
 - [Test cases, results and acceptance criteria](docs/TESTING.md)
 - [Independent calculation verification](docs/CALCULATION_VERIFICATION.md)
 - [AI-use disclosure](docs/AI_USE.md)
-- Final report: **pending team review and completion** (1,500–2,000 words).
-- Presentation slides: **pending**.
-- Loom video URL: **pending team recording** (maximum one minute).
-- Team-member names: **pending**.
 
-Do not submit until the remaining deliverables and links are complete. The original brief specifies ≤6 slides and ≤5 minutes; later class notes mention 7 minutes. Confirm the updated presentation limit with the instructor, and use the stricter limit until confirmed. Upload all final deliverables to the repo before presenting; submit only the repo URL through Canvas.
+
 
 ## Limits
 
