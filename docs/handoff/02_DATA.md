@@ -1,6 +1,6 @@
 # Member 2 — Data / Analysis
 
-Name: Julian Christian Simmons  Due: 11/30/2026  Reviewer: Lead
+Name: Taiga Fukushima  Due: 11/30/2026  Reviewer: Lead
 
 Own src/csv.js, src/data.js, src/analytics.js, public/data and docs/DATA.md. Hand validated dataset and analysis objects to Member 3; metadata schema to Member 4.
 
