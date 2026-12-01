@@ -49,7 +49,7 @@ Frontend: HTML, CSS and JavaScript, not Streamlit. Layered architecture with six
 
 Import this repository into Vercel. Select the `feature/web-portfolio` branch for a preview, or merge the reviewed PR before deploying main. Framework preset: **Other**. Build command: `npm run build`. Output directory: `dist`. No environment variables or API keys are needed. `vercel.json` contains these settings and security headers. See [Vercel build configuration](https://vercel.com/docs/builds/configure-a-build).
 
-Deployment status: **not deployed or verified on Vercel yet**. Local browser verification is not deployment verification. Follow [deployment checklist](docs/TESTING.md) after connecting the repository.
+Deployment status: **Verified and deployed or Vercel**. It can be found [here](https://stock-portfolio-six-omega.vercel.app/).
 
 ## Team and submission status
 
