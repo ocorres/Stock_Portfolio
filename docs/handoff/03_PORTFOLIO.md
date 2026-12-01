@@ -1,6 +1,6 @@
 # Member 3 — Portfolio Strategy / Math
 
-Name: Julian Christian Simmons  Due: 11/30/2026  Reviewer: Lead + Member 2 for formulas
+Name: Omar Corres Salazar  Due: 11/30/2026  Reviewer: Lead + Member 2 for formulas
 
 Own src/strategies.js, src/portfolio.js, docs/STRATEGY.md and calculation verification. Input is aligned metrics/covariance; output is selection plus evaluation for the UI.
 
